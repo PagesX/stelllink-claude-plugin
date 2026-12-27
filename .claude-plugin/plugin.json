@@ -1,0 +1,19 @@
+{
+  "name": "stelllink",
+  "displayName": "Stelllink",
+  "version": "1.0.0",
+  "description": "Save files from your Claude conversations to Stelllink Drive, organize them in folders, reopen them in another chat from one link, and restore earlier versions.",
+  "author": {
+    "name": "PagesX",
+    "email": "team@pagesx.com",
+    "url": "https://www.stelllink.com/"
+  },
+  "homepage": "https://www.stelllink.com/",
+  "license": "MIT",
+  "keywords": ["files", "documents", "file storage", "file organization", "links", "version history", "save chat results", "productivity"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://help.stelllink.com/",
+  "supportUrl": "https://help.stelllink.com/",
+  "privacyPolicyUrl": "https://www.stelllink.com/privacy",
+  "termsOfServiceUrl": "https://www.stelllink.com/terms"
+}

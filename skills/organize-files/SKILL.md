@@ -1,0 +1,13 @@
+---
+name: organize-files
+description: Tidy files in Stelllink Drive by finding them, making folders, renaming and moving them. Use when the user asks to organize, sort, rename or move files kept in Stelllink, for example "스텔링크 파일 정리해 줘".
+---
+
+# Organize Stelllink files
+
+1. Find the files with `stelllink_find_items` and the possible places with `stelllink_list_destinations`.
+2. Before changing more than one file, show a short plan: current name, new name, and new folder. Wait for the user's approval.
+3. Make missing folders with `stelllink_create_folder`, then rename or move each file with `stelllink_update_file`. Links and version history stay the same.
+4. Report what was changed and list anything that failed.
+
+These tools can't delete files or publish them. For those, point the user to the Stelllink app or website.

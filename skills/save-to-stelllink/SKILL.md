@@ -1,0 +1,21 @@
+---
+name: save-to-stelllink
+description: Save a file or a result from this conversation to Stelllink Drive and return its link. Use when the user asks to keep, store or save a document, report, table, attachment or other file in Stelllink, for example "save this to Stelllink" or "스텔링크에 저장해 줘".
+---
+
+# Save to Stelllink
+
+1. Pick the tool by where the file comes from.
+   - Text written in this conversation (Markdown, TXT, CSV, JSON): `stelllink_save_file` with the exact bytes.
+   - A file the user attached: `stelllink_save_attachment`. If the original can't be bound, use `stelllink_prepare_file_upload` and ask for the same file. Don't rebuild an attachment from its preview.
+   - A file on the user's computer, when a shell is available: `stelllink_create_upload_session`, send the file as its result describes, then `stelllink_complete_upload`.
+2. Pick the place.
+   - If the user named a place, use exactly that one. Pass a folder link to `stelllink_resolve_destination`, or let them choose from `stelllink_list_destinations`.
+   - If they didn't, set `useDefaultDestination: true` on a save tool that accepts it. An upload session needs an exact destination.
+3. If several accounts are connected, ask which one to use and keep it for the whole task.
+4. Use one new idempotency key per file, and the same key when retrying that file.
+5. Say the file is saved only after a tool returns its item reference. Then give the file name, where it is, and its link.
+
+Saving doesn't make a file public: it keeps the access rules of the place it is saved in. If a plan limit is reached, say which limit it is and show the options the tool returned.
+
+Stelllink Drive is separate from Google Drive. If the user points to a Google Drive location, tell them to open it in the Stelllink app or website, and stop there.

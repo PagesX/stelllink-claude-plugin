@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "stelllink": {
+      "type": "http",
+      "url": "https://mcp.stelllink.com/mcp/v1"
+    }
+  }
+}
