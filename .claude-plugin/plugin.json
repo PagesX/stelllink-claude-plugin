@@ -11,7 +11,7 @@
   "homepage": "https://www.stelllink.com/",
   "license": "MIT",
   "keywords": ["files", "documents", "file storage", "file organization", "links", "version history", "save chat results", "productivity"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://help.stelllink.com/",
   "supportUrl": "https://help.stelllink.com/",
   "privacyPolicyUrl": "https://www.stelllink.com/privacy",
