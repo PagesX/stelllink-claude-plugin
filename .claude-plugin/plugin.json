@@ -1,7 +1,7 @@
 {
   "name": "stelllink",
   "displayName": "Stelllink",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Save files from your Claude conversations to Stelllink Drive, organize them in folders, reopen them in another chat from one link, and restore earlier versions.",
   "author": {
     "name": "PagesX",

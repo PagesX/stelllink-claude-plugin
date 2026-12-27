@@ -14,7 +14,7 @@ Keep the files you make with Claude in Stelllink Drive. Save a report, table or 
 
 | Skill | What it does |
 | --- | --- |
-| `save-to-stelllink` | Saves text from the conversation, attachments and local files |
+| `save-to-stelllink` | Saves text from the conversation and files you attach |
 | `continue-file` | Reopens a file, saves new versions and restores earlier ones |
 | `organize-files` | Finds, renames and moves files, and makes folders |
 
@@ -24,7 +24,7 @@ You need a Stelllink account. Claude opens the Stelllink sign-in page when you c
 
 ## What it connects to
 
-The plugin contains instructions and one remote connection, `https://mcp.stelllink.com/mcp/v1`, run by PagesX. It has no hooks and runs no code of its own. When you ask Claude to save or change a file, the file's contents, name and location are sent to Stelllink. For a file on your computer, Claude may upload it with a shell command to the one-time address Stelllink returns.
+The plugin contains instructions and one remote connection, `https://mcp.stelllink.com/mcp/v1`, run by PagesX. It has no hooks and runs no code of its own. When you ask Claude to save or change a file, the file's contents, name and location are sent to Stelllink. To save a file from your computer, attach it to the conversation or pick it in the upload card. The plugin doesn't run shell commands to send or download files.
 
 The plugin works with files in Stelllink Drive. It doesn't read Google Drive, delete files or make them public.
 
