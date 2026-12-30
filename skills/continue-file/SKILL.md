@@ -1,6 +1,6 @@
 ---
 name: continue-file
-description: Reopen a file saved in Stelllink, keep working on it, save the changes as a new version under the same link, or go back to an earlier version. Use when the user shares a Stelllink file link or asks to find, continue, update or restore a file in Stelllink.
+description: Reopen a file saved in Stelllink, keep working on it, save the changes as a new version under the same link, or go back to an earlier version. Use when the user shares a Stelllink file link or asks to find, continue, update or restore a file in Stelllink, for example "스텔링크 파일 이어서 작업해 줘" or "스텔링크 파일 이전 버전으로 되돌려 줘".
 ---
 
 # Continue a Stelllink file

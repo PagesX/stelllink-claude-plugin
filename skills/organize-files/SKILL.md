@@ -1,6 +1,6 @@
 ---
 name: organize-files
-description: Tidy files in Stelllink Drive by finding them, making folders, renaming and moving them. Use when the user asks to organize, sort, rename or move files kept in Stelllink, for example "스텔링크 파일 정리해 줘".
+description: Tidy files in Stelllink Drive by finding them, making folders, renaming and moving them. Use when the user asks to organize, sort, rename or move files kept in Stelllink, for example "스텔링크 파일 정리해 줘" or "스텔링크에서 파일 찾아 줘".
 ---
 
 # Organize Stelllink files

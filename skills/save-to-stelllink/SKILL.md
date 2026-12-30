@@ -1,6 +1,6 @@
 ---
 name: save-to-stelllink
-description: Save a file or a result from this conversation to Stelllink Drive and return its link. Use when the user asks to keep, store or save a document, report, table, attachment or other file in Stelllink, for example "save this to Stelllink" or "스텔링크에 저장해 줘".
+description: Save a file or a result from this conversation to Stelllink Drive and return its link. Use when the user asks to keep, store or save a document, report, table, attachment or other file in Stelllink, for example "save this to Stelllink", "스텔링크에 파일 저장해 줘" or "스텔링크에 올리고 파일 링크 줘".
 ---
 
 # Save to Stelllink

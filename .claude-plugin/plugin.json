@@ -1,8 +1,8 @@
 {
   "name": "stelllink",
   "displayName": "Stelllink",
-  "version": "1.0.1",
-  "description": "Save files from your Claude conversations to Stelllink Drive, organize them in folders, reopen them in another chat from one link, and restore earlier versions.",
+  "version": "1.0.2",
+  "description": "Cloud file storage for your Claude conversations. Save files and documents to Stelllink Drive, organize files in folders, reopen them in another chat from one link, and restore earlier versions.",
   "author": {
     "name": "PagesX",
     "email": "team@pagesx.com",
