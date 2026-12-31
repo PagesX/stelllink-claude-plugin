@@ -1,6 +1,6 @@
 ---
 name: continue-file
-description: Reopen a file saved in Stelllink, keep working on it, save the changes as a new version under the same link, or go back to an earlier version. Use when the user shares a Stelllink file link or asks to find, continue, update or restore a file in Stelllink, for example "스텔링크 파일 이어서 작업해 줘" or "스텔링크 파일 이전 버전으로 되돌려 줘".
+description: Reopen a file saved in Stelllink, keep working on it in this conversation, and save the changes as a new version under the same link. Use when the user shares a Stelllink file link or asks to find, open, continue or update a file in Stelllink, for example "open this Stelllink link and continue", "Stelllinkのファイルの続きを作業して" or "스텔링크 파일 이어서 작업해 줘".
 ---
 
 # Continue a Stelllink file
@@ -16,9 +16,3 @@ description: Reopen a file saved in Stelllink, keep working on it, save the chan
 1. Read the current file first and keep its version ID.
 2. Call `stelllink_save_file_version` with that ID as `baseVersionId` and a new idempotency key. The link stays the same and the earlier version is kept.
 3. If the file changed in the meantime, read it again, show the user what differs, and agree on the result before saving.
-
-## Go back to an earlier version
-
-1. Show the versions from `stelllink_list_versions` with their dates.
-2. Ask the user to confirm the exact version.
-3. Call `stelllink_restore_version` only after that confirmation. The version that was current stays in the history.

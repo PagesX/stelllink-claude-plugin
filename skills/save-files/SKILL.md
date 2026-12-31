@@ -1,9 +1,9 @@
 ---
-name: save-to-stelllink
-description: Save a file or a result from this conversation to Stelllink Drive and return its link. Use when the user asks to keep, store or save a document, report, table, attachment or other file in Stelllink, for example "save this to Stelllink", "스텔링크에 파일 저장해 줘" or "스텔링크에 올리고 파일 링크 줘".
+name: save-files
+description: Save files, documents, reports, tables or attachments from this conversation to Stelllink cloud storage and return a link. Use when the user asks to keep, store or save something in Stelllink, for example "save this report to Stelllink", "Stelllinkへのファイル保存をお願い", "스텔링크에 파일 저장해 줘", "스텔링크에 보고서 저장해 줘" or "스텔링크를 클라우드 저장소로 쓰고 싶어".
 ---
 
-# Save to Stelllink
+# Save files to Stelllink
 
 1. Pick the tool by where the file comes from.
    - Text written in this conversation (Markdown, TXT, CSV, JSON): `stelllink_save_file` with the exact bytes.

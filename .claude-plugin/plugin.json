@@ -1,8 +1,8 @@
 {
   "name": "stelllink",
-  "displayName": "Stelllink",
-  "version": "1.0.2",
-  "description": "Cloud file storage for your Claude conversations. Save files and documents to Stelllink Drive, organize files in folders, reopen them in another chat from one link, and restore earlier versions.",
+  "displayName": "Stelllink - Files & Links",
+  "version": "1.0.3",
+  "description": "Cloud storage for the files you make with Claude. Save files and documents to Stelllink Drive, organize files in folders, reopen them in another chat from one link, and use version history to restore earlier versions.",
   "author": {
     "name": "PagesX",
     "email": "team@pagesx.com",
@@ -10,7 +10,7 @@
   },
   "homepage": "https://www.stelllink.com/",
   "license": "MIT",
-  "keywords": ["files", "documents", "file storage", "file organization", "links", "version history", "save chat results", "productivity"],
+  "keywords": ["files", "documents", "file storage", "cloud storage", "file organization", "links", "version history", "save chat results", "productivity"],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://help.stelllink.com/",
   "supportUrl": "https://help.stelllink.com/",
